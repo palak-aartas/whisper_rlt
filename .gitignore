@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+models/
+tmp_audio/
+asd.py
+test-*
+.venv/
+*.pem
+visits.csv
